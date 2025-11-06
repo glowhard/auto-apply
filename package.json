@@ -1,0 +1,50 @@
+{
+  "name": "auto-apply-careerflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.11.1",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Shobhit Agarwal",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.804.0",
+    "@aws-sdk/s3-request-presigner": "3.806.0",
+    "axios": "1.9.0",
+    "bcrypt": "5.1.1",
+    "bcryptjs": "3.0.2",
+    "compression": "^1.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "16.5.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "7.5.0",
+    "express-validator": "7.2.1",
+    "firebase-admin": "13.2.0",
+    "google-auth-library": "9.15.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "9.0.2",
+    "mime-types": "3.0.1",
+    "moment": "2.30.1",
+    "mongodb": "6.17.0",
+    "mongoose": "8.13.1",
+    "morgan": "1.10.0",
+    "natural": "8.0.1",
+    "nodemailer": "6.10.1",
+    "winston-daily-rotate-file": "5.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "nodemon": "3.1.10",
+    "prettier": "3.5.3"
+  }
+}
